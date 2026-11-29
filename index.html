@@ -128,16 +128,12 @@
       </div>
      </div>
      <div class="turn">
-      <span class="eyebrow">
-       UP NEXT
-      </span>
-      <div class="player" id="playerName">
-       Player 1
-      </div>
-      <div class="muted" id="progress">
-       Letter 1 of 26
-      </div>
+      <div class="muted" id="progress">Letter 1 of 26</div>
      </div>
+    </div>
+    <div class="hero-scores">
+     <div class="score-list" id="scoreList" aria-label="Player scores"></div>
+     <div class="score-tools"><button class="ghost small" id="clearScores">Reset scores</button></div>
     </div>
     <div class="timer-row">
      <div class="clock" id="clock">
@@ -197,18 +193,6 @@
      New round →
     </button>
    </div>
-   <section class="panel scores">
-    <div class="answer-heading">
-     <h2>
-      Scores
-     </h2>
-     <button class="ghost small" id="clearScores">
-      Reset scores
-     </button>
-    </div>
-    <div class="score-list" id="scoreList">
-    </div>
-   </section>
    <footer>
     <span id="offlineStatus">
      Loading answers…
@@ -216,7 +200,7 @@
     <span id="databaseSize">
     </span>
     <span id="versionInfo">
-     v3.2
+     v3.3
     </span>
    </footer>
   </main>
