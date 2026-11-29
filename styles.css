@@ -14,5 +14,5 @@ footer{flex-wrap:wrap}
 
 [hidden]{display:none!important}.bonus{background:#78551a;color:white}.controls{gap:6px}.controls>*{min-width:0;padding:10px 5px;font-size:15px}#answerEntry{width:100%;padding:10px;margin:6px 0;border:1px solid #b7c9da;border-radius:8px;font:inherit}#usedWrap{font-size:13px;overflow-wrap:anywhere}.score{gap:5px;flex-wrap:wrap}
 
-/* v3.3: live scores in the main game panel */
+/* v3.4: live scores in the main game panel */
 .hero-scores{margin:0 0 10px}.hero .score-list{grid-template-columns:repeat(auto-fit,minmax(76px,1fr));gap:6px;margin:0}.hero .score{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-width:0;padding:7px 3px;background:#ffffff14;color:#fff;border:2px solid #ffffff35;text-align:center}.hero .score-name{font-size:12px;font-weight:650;overflow-wrap:anywhere}.hero .score strong{font-size:25px;line-height:1.1}.hero .score-status{font-size:10px;min-height:14px;font-weight:750}.hero .active-score{background:#ffdf82;color:#173d70;border-color:#fff1c4}.score-tools{display:flex;justify-content:flex-end;margin-top:5px}.score-tools button{font-size:11px;min-height:28px;padding:4px 8px}.hero-row{align-items:center}

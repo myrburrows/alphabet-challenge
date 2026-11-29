@@ -1,5 +1,5 @@
-// Version 3.3: cache the application shell, refresh the database online.
-const CACHE = 'alphabet-challenge-shell-v3.3';
+// Version 3.4: cache the application shell, refresh the database online.
+const CACHE = 'alphabet-challenge-shell-v3.4';
 const DATA_CACHE = 'alphabet-challenge-data-v3.1';
 const SHELL = ['./', './index.html', './styles.css', './app.js',
   './manifest.webmanifest', './icon-192.png', './icon-512.png'];
